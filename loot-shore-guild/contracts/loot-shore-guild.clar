@@ -1,0 +1,1 @@
+;; LootShore Guild
